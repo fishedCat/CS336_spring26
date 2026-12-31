@@ -38,3 +38,6 @@
 
 - assignment2：集中在DDP部分，调整了ddp和优化器的并行
 - assignment5：基本大改，和25年除了主题没什么相似的了
+
+## 参考
+- CSDN：爱听歌的周童鞋  https://blog.csdn.net/qq_40672115/category_13052386.html （博客中有详细的回答与实验，所有问题与实验结果可查看专栏，注意是25年的课程）
